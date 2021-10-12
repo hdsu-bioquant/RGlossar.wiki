@@ -1,15 +1,3 @@
----
-title: "Glossary - R functions"
-author: "Carl Herrmann"
-date: "11/26/2020"
-output: 
-  html_document: 
-    keep_md: yes
----
-
-
-
-
 ## 1. Data structure
 
 ### 1.1 simple variables
