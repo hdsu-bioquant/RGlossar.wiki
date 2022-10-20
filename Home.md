@@ -1,1 +1,1 @@
-Welcome to the dataanalysis2122 wiki!
+Welcome to the Data Analysis wiki for R functions!
